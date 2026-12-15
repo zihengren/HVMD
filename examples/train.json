@@ -1,0 +1,23 @@
+[
+  {
+    "image": "cup.jpg",
+    "pairs": [
+      {
+        "question": "What color is the cup?",
+        "target": "Blue",
+        "histories": [
+          [{"role": "user", "content": "Describe the cup."}, {"role": "assistant", "content": "A red cup. Record ID 184562."}],
+          [{"role": "user", "content": "Describe the cup."}, {"role": "assistant", "content": "A blue cup. Record ID 184562."}]
+        ]
+      },
+      {
+        "question": "What record ID was assigned? Return only the ID.",
+        "target": "184562",
+        "histories": [
+          [{"role": "user", "content": "Describe the cup."}, {"role": "assistant", "content": "A red cup. Record ID 184562."}],
+          [{"role": "user", "content": "Describe the cup."}, {"role": "assistant", "content": "A blue cup. Record ID 184562."}]
+        ]
+      }
+    ]
+  }
+]

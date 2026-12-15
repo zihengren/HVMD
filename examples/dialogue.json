@@ -1,0 +1,7 @@
+{
+  "history": [
+    {"role": "user", "content": "What color is the cup? Save the record ID B17."},
+    {"role": "assistant", "content": "The cup is red. The record ID is B17."}
+  ],
+  "question": "What color is the cup in the image? Give a short answer."
+}

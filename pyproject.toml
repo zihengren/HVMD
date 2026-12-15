@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hvmd"
+version = "0.1.0"
+description = "History–Vision Mixture Decoding for multi-turn visual question answering"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0.1"]
+
+[tool.setuptools]
+packages = ["hvmd"]
+
+[tool.black]
+line-length = 96
+
+[tool.setuptools.package-data]
+hvmd = ["projection.pt"]

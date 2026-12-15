@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+runs/
+cache/
+data/
+*.log
+*.pt
+!checkpoints/llava.pt
+!checkpoints/mplug.pt
+!checkpoints/share.pt
+!hvmd/projection.pt
